@@ -1,0 +1,69 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 16px;
+}
+.avatar {
+    width: 40%;
+    max-width: 25rem;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 5rem auto;
+    
+}
+.card {
+    width: 60%;
+    max-width: 45rem;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    line-height: 2rem;
+    background: #0353a4;
+}
+.top{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.contact-container{
+    width: 100%;
+    max-width: 10rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: .5rem;
+}
+.info{
+    margin: 0 auto;
+}
+.info p {
+    font-style: italic;
+}
+.email-btn, .phone-btn{
+    color: black;
+    font-weight: bold;
+    display: inline-block;
+    padding: .5rem 1rem;
+    border-radius: .25rem;
+}
+.email-btn:hover, .phone-btn:hover {
+    color: #eee;
+    background: #02407e;
+}
+.email-btn:active, .phone-btn:active{
+    color: red;
+}
+.border {
+    border: 3px solid #1E1B18;
+    border-radius: .25rem;
+}
