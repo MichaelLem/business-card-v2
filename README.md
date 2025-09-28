@@ -15,7 +15,7 @@ A simple, responsive business card built with HTML and CSS. Includes an avatar, 
 
 ## Usage
 
-- View the live project: [Business Card v2](#)
+- View the live project: [Business Card v2](https://michaellem.github.io/business-card-v2)
 
 ## Notes
 
